@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="CSS/log.css">
+    <link rel="stylesheet" href="CSS/all.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="mb-4 h-12 gap-3 bg-black flex flex-row flex-nowrap justify-center items-center md:mb-6 md:h-20 md:gap-4 xl:mb-8 xl:h-28 xl:gap-5">
+            <img class="w-20 h-16 md:w-36 md:h-28 xl:w-52 xl:h-40" src="Images/logo-1-removebg-preview.png" alt="">
+            <span class="text-white font-bold font-serif text-xl md:text-3xl">Sign Up & Discover Your Style</span>
+    </header>
+
+    <div class="form-container relative m-auto border border-4 border-[#cdba96] rounded-2xl h-[80vh] w-[360px] md:w-[490px]">
+        <form class="absolute bg-white text-center rounded-xl top-[50%] left-[50%] p-6 w-72 md:p-8 md:w-96" id="registet_form">
+            <h2 class="font-bold text-2xl md:text-3xl">أنشئ حساب</h2>
+            <div class="relative w-60 mt-3 md:w-80 mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-8 text-md md:h-12 md:p-4 md:pr-10 md:text-lg" type="text" placeholder="Full Name" id="username" required>
+                <i class="far fa-user absolute top-[50%] text-[#cdba96] right-[10px] text-lg md:right-[15px] md:text-2xl"></i>
+            </div>
+            <div class="relative w-60 mt-2 md:w-80 mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-8 text-md md:h-12 md:p-4 md:pr-10 md:text-lg" type="email" placeholder="Email" id="email" required>
+                <i class="far fa-envelope absolute top-[50%] text-[#cdba96] right-[10px] text-lg md:right-[15px] md:text-2xl"></i>
+            </div>
+            <div class="relative w-60 mt-2 md:w-80 mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-[55px] text-md md:h-12 md:p-3 md:text-lg md:pr-16" type="password" placeholder="Strong Password" id="password" required>
+                <i class="fas fa-lock absolute top-[50%] text-[#cdba96] right-[10px] text-lg md:right-[15px] md:text-2xl"></i>
+                <i class="far fa-eye  eyes absolute top-[50%] text-[#cdba96] right-[28px] text-lg md:right-[40px] md:text-xl" id="eye"></i>
+                <i class="far fa-eye-slash  eyes absolute top-[50%] text-[#cdba96] right-[28px] text-lg md:right-[40px] md:text-xl" id="closed_eye"></i>
+            </div>
+            <div class="relative w-60 mt-2 md:w-80 mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-[55px] text-md md:h-12 md:p-3 md:text-lg md:pr-16" type="password" placeholder="Confirm Password" id="confirm_pass" required>
+                <i class="fas fa-check-circle absolute top-[50%] text-[#cdba96] right-[10px] text-lg md:right-[15px] md:text-2xl" id="check_i"></i>
+                <i class="far fa-eye  eyes absolute top-[50%] text-[#cdba96] right-[30px] text-lg md:right-[40px] md:text-xl" id="eye1"></i>
+                <i class="far fa-eye-slash  eyes absolute top-[50%] text-[#cdba96] right-[30px] text-lg md:right-[40px] md:text-xl" id="closed_eye1"></i>
+            </div>
+            <input class="text-white bg-black font-bold border-0 duration-500 rounded-md mt-4 w-full h-10 text-md md:mt-8 md:h-12 md:text-xl" type="submit" value="أنشئ حساباً" id="sign_up">
+            <p class="mt-3 text-md md:text-xl md:mt-5">بالتسجيل, أنت توافق على <a class="text-[#cdba96] font-bold" href="#">شروطنا</a></p>
+            <p class="mt-3 text-md md:text-xl md:mt-5" style="font-size: 20px;">لديك حساب بالفعل ! <a class="text-[#cdba96] font-bold" href="login.html">تسجيل الدخول </a></p>
+    </form>
+    </div>
+
+    
+    <script src="JS/register.js"></script>
+</body>
+</html>

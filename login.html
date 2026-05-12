@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="CSS/log.css">
+    <link rel="stylesheet" href="CSS/all.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="mb-4 h-12 gap-3 bg-black flex flex-row flex-nowrap justify-center items-center md:mb-8 md:h-28 md:gap-5">
+            <img class="w-20 h-16 md:w-52 md:h-40" src="Images/logo-1-removebg-preview.png" alt="">
+            <span class="text-white font-bold font-serif text-xl md:text-3xl">Log In & Continue Shopping</span>
+    </header>
+
+    <div class="form-container relative m-auto border border-4 border-[#cdba96] rounded-2xl h-[80vh] w-[360px] md:w-[490px]">
+        <form class="absolute bg-white text-center rounded-xl top-[50%] left-[50%] p-6 w-72 md:p-8 md:w-96" id="registet_form">
+            <h2 class="font-bold text-2xl md:text-3xl">أهلا بعودتك</h2>
+            <p class="text-[#b8955e] mt-3 text-sm md:mt-5 md:text-lg">الرجاء إعادة إدخال المعلومات لتأكيد التسجيل</p>
+            <div class="relative w-60 mt-3 md:w-80 md:mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-7 text-md md:h-12 md:p-4 md:pr-10 md:text-lg" type="text" placeholder="Enter Your Username" id="username" required autocomplete="on">
+                <i class="far fa-user absolute top-[50%] text-[#cdba96] right-[10px] text-lg md:right-[15px] md:text-xl"></i>
+            </div>
+            <div class="relative w-60 mt-2 md:w-80 md:mt-5">
+                <input class="block w-full border border-2 border-[#cdba96] rounded-md h-10 p-2 pr-12 text-md md:h-12 md:p-3 md:text-lg md:pr-16" type="password" placeholder="Your Password" id="password" required autocomplete="on">
+                <i class="fas fa-lock absolute top-[50%] text-[#cdba96] right-[10px] text-md md:right-[15px] md:text-xl"></i>
+                <i class="far fa-eye  eyes absolute top-[50%] text-[#cdba96] right-[28px] text-md md:right-[40px] md:text-xl" id="eye"></i>
+                <i class="far fa-eye-slash  eyes absolute top-[50%] text-[#cdba96] right-[28px] text-md md:right-[40px] md:text-xl" id="closed_eye"></i>
+            </div>
+            <input class="text-white bg-black font-bold border-0 duration-500 rounded-md mt-4 w-full h-10 text-md md:mt-8 md:h-12 md:text-xl" type="submit" value="تسجيل الدخول" id="sign_in">
+            <p class="register-p mt-3 text-md md:text-xl md:mt-5">ليس لديك حساب ! <a class="text-[#cdba96] font-bold" href="register.html">أنشئ حساباً</a></p>
+    </form>
+    </div>
+
+    
+    <script src="JS/login.js"></script>
+</body>
+</html>

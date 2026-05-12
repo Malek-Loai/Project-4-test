@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+
+body{
+    background-image: url(../Images/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.form-container{
+    background-image: url(../Images/form-background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+form{
+    transform: translate(-50% , -50%);
+}
+
+form div input{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    outline: none;
+}
+
+form div i{
+    transform: translateY(-50%);
+    pointer-events: none; /* لمنع الايقونة من اعاقة الضغط على الحقل */
+}
+
+form .eyes{
+    pointer-events: auto;
+}
+
+form .eyes:hover{
+    cursor: pointer;
+}
+
+form #eye , #eye1{
+    display: none;
+}
+
+form input[type="submit"]:hover{
+    cursor: pointer;
+    opacity: 0.75;
+}

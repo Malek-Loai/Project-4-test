@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STYLEK wear</title>
+    <link rel="stylesheet" href="CSS/all.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="fixed top-0 right-0 w-full z-50">
+        <div class="w-full flex justify-center items-center bg-[#c8a97e] font-bold font-serif [word-spacing:3px] h-6 text-lg md:h-7 md:text-xl 2xl:h-8 2xl:text-2xl">
+            شحن مجاني للطلبات فوق &nbsp;<bdi><b>50$</b></bdi>
+        </div>
+        <div class="relative px-6 pr-16 md:pr-16 lg:pr-16 h-12 bg-black flex flex-row flex-nowrap justify-between items-center md:px-12 md:h-20 2xl:px-20 2xl:h-32">
+            <button id="menuBtn" class="absolute right-2 xl:hidden text-white text-2xl focus:outline-none font-bold">|||</button>
+            <div class="flex items-center">
+                <span class="cart-count rounded-full flex justify-center items-center font-bold bg-white text-[#b8955e] w-6 h-6 text-md md:w-7 md:h-7 md:text-lg">1</span>
+                <a href="cart.html"><i class="fas fa-shopping-bag text-[#b8955e] text-3xl mr-2 md:text-4xl md:mr-3 2xl:mr-4 duration-200"></i></a>
+            </div>
+            <nav id="menu" class="hidden absolute bg-black top-12 md:top-16 right-0 w-[130px] xl:block xl:static xl:w-[600px] 2xl:w-[650px]">
+                <ul class="flex flex-col px-3 py-3 gap-3 xl:flex-row xl:flex-nowrap xl:justify-between xl:items-center xl:w-full">
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">الرئيسية</li>
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">تسوق</li>
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">عروضنا</li>
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">عن <bdi>STYLEK</bdi></li>
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">سياساتنا</li>
+                    <li class="font-bold text-white xl:text-lg 2xl:text-xl">تواصل معنا</li>
+                </ul>
+            </nav>
+            <img class="w-20 h-16 md:w-36 md:h-28 2xl:w-52 2xl:h-40" src="Images/logo-1-removebg-preview.png" alt="">
+            <div class="buttons flex flex-row flex-nowrap gap-1 md:gap-2 2xl:gap-3" id="BtnsDiv">
+                <a href="register.html" class="register"><button class="register-btn bg-black text-white border border-[#c8a97e] rounded-full duration-200 w-20 h-8 border-1 text-md md:w-24 md:h-10 md:border-2 md:text-lg 2xl:w-28 2xl:h-12 2xl:border-2 2xl:text-2xl">Sign Up</button></a>
+                <a href="login.html" class="login"><button class="login-btn bg-[#c8a97e] text-white rounded-full duration-200 w-20 h-8 text-md md:w-24 md:h-10 md:text-lg 2xl:w-28 2xl:h-12 2xl:text-2xl">Log In</button></a>
+            </div>
+            <div class="hidden flex flex-row flex-nowrap gap-1 md:gap-2 2xl:gap-3" id="user_info">
+                <h3 class="name inline text-xl" id="Name"></h3>
+                <!-- <button class="logout-btn bg-black text-white border border-[#c8a97e] rounded-full duration-200 w-20 h-8 border-1 text-md md:w-24 md:h-10 md:border-2 md:text-lg 2xl:w-28 2xl:h-12 2xl:border-2 2xl:text-2xl" id="logout_Btn">Log Out</button> -->
+            </div>
+        </div>
+    </header>
+
+    <!-- ------------------------------------------------ -->
+    
+    <main class="relative w-100 h-screen px-20">
+        <div class="hero absolute top-36 left-8 md:top-44 md:left-12 xl:top-56 xl:left-16">
+            <p class="small text-3xl">DEFINE YOUR</p>
+            <h2 class="mt-3 text-6xl">SIGNATURE</h2>
+            <h2 class="text-[#c8a97e] -mt-1 text-6xl">STYLE <i class="fas fa-star-half-alt"></i></h2>
+            <p class="bg-[#c8a97e] h-1 w-48 mt-1"></p>
+            <p class="ar text-xl mt-4">أسلوبك, هويتك, تميزك</p>
+            <p class="ar text-lg mt-4">قطع شبابية بتصميم عصري و جودة عالية</p>
+            <button class=" text-white bg-black w-48 rounded-md mt-6 duration-500 h-16 text-2xl">تسوق الآن</button>
+        </div>
+        <h2 class="center-logo text-5xl lg:text-7xl xl:text-8xl absolute top-[80%] left-[120px] md:text-6xl md:left-[145px] lg:top-[50%] lg:left-[50%]">STYLEK</h2>
+        <img class="absolute top-80 -right-28 w-[450px] h-[450px] md:top-56 md:w-[550px] md:h-[550px] xl:top-32 xl:w-[650px] xl:h-[650px]" src="Images/model-2-removebg-preview.png" alt="">
+    </main>
+
+    <!-- ------------------------------------------------- -->
+
+    <section class="section-2 bg-white w-full py-12 xl:py-20 px-12">
+        <div class="w-full m-auto text-center m-auto md:grid md:grid-cols-2 md:gap-10 xl:grid-cols-4">
+            <div class="service w-60 m-auto flex flex-row flex-nowrap justify-between items-center gap-5">
+                <i class="fas fa-truck-moving car-i text-5xl text-[#c8a97e]"></i>
+                <div class="service-info w-44">
+                    <h3 class="font-bold text-xl">شحن سريع</h3>
+                    <p class="text-lg">إلى جميع محافظات سورية</p>
+                </div>
+            </div>
+            <div class="service w-60 m-auto flex flex-row flex-nowrap justify-between items-center gap-5 mt-16 md:mt-0">
+                <i class="fas fa-ribbon text-5xl text-[#c8a97e]"></i>
+                <div class="service-info w-44">
+                    <h3 class="font-bold text-xl">جودة مضمونة</h3>
+                    <p class="text-lg">خامات مختارة بعناية</p>
+                </div>
+            </div>
+            <div class="service w-60 m-auto flex flex-row flex-nowrap justify-between items-center gap-5 mt-16 md:mt-0">
+                <i class="fas fa-box-open text-5xl text-[#c8a97e]"></i>
+                <div class="service-info w-44">
+                    <h3 class="font-bold text-xl">إرجاع سهل</h3>
+                    <p class="text-lg">خلال 7 أيام</p>
+                </div>
+            </div>
+            <div class="service w-60 m-auto flex flex-row flex-nowrap justify-between items-center gap-5 mt-16 md:mt-0">
+                <i class="fas fa-lock text-5xl text-[#c8a97e]"></i>
+                <div class="service-info w-44">
+                    <h3 class="font-bold text-xl">دفع آمن</h3>
+                    <p class="text-lg">طرق دفع متعددة و آمنة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------- -->
+
+    <section class="section-3 w-full bg-[whitesmoke] p-12">
+        <div class="container m-auto text-center md:grid md:grid-cols-2 md:gap-12 xl:grid-cols-4">
+            <div class="item item1 m-auto w-80 h-[416px]">
+                <p class="mt-12 text-xl duration-700">اطبع إبداعك على تيشيرت سادة أنيق يعبر عنك <br><span class="font-bold text-2xl">يبرز شخصيتك</span></p>
+                <h2 class="m-auto w-fit mt-48 text-3xl font-bold duration-500">T-shirts</h2>
+                <a class="block duration-500 text-2xl font-bold text-[brown]" href="#">تسوق الآن</a>
+            </div>
+            <div class="item item2 m-auto w-80 h-[416px] mt-10 md:mt-0">
+                <p class="mt-12 text-xl duration-700">تيشيرتات بولو الفخمة التي تجمع بين الأناقة الكلاسيكية <span class="font-bold text-2xl">و اللمسة العصرية</span></p>
+                <h2 class="m-auto w-fit mt-48 text-3xl font-bold duration-500">Polo</h2>
+                <a class="block duration-500 text-2xl font-bold text-[brown]" href="#">تسوق الآن</a>
+            </div>
+            <div class="item item3 m-auto w-80 h-[416px] mt-10 md:mt-0">
+                <p class="mt-12 text-xl duration-700">جينز عصري فاخر يمنحك الراحة و الأناقة و الثقة في كل خطوة لدى <bdi><span class="font-bold text-2xl">'STYLEK'</span></bdi></p>
+                <h2 class="m-auto w-fit mt-48 text-3xl font-bold duration-500">Jeans</h2>
+                <a class="block duration-500 text-2xl font-bold text-[brown]" href="#">تسوق الآن</a>
+            </div>
+            <div class="item item4 m-auto w-80 h-[416px] mt-10 md:mt-0">
+                <p class="mt-12 text-xl duration-700">أكمل ستايلك مع كاب أنيق يحافظ على أناقتك <br><span class="font-bold text-2xl">و يعبر عنك</span></p>
+                <h2 class="m-auto w-fit mt-48 text-3xl font-bold duration-500">Caps</h2>
+                <a class="block duration-500 text-2xl font-bold text-[brown]" href="#">تسوق الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------------------------------- -->
+    
+    
+    <script src="JS/script.js"></script>
+</body>
+</html>
